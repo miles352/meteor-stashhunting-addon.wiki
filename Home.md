@@ -26,7 +26,7 @@ This module provides some additional uses of an elytra. While the module is enab
   - **Start Position** - The start position. Click "Set Here" on the highway/tunnel where you want the obstacle passer to path find to. The Y value is ignored.
 - **Away From Start Position** - If enabled, you will go away from the start position, if disabled you will go towards it.
 - **Distance** - The distance in blocks that the obstacle passer should place the baritone goal.
-- **Y Level** - The Y level of the highway/tunnel. It is important to have this correct or the obstacle passer will not work.
+- **Y Level** - The Y level of the highway/tunnel. It is important to have this correct or the obstacle passer will not work. Some clients show this value as the Y level at your head; to be sure you have the correct number open the f3 menu, look at the ground, and use the Y value from the targeted block shown on the right of the menu.
 - **Avoid Portal Traps** - If this is enabled, newly loaded chunks will be scanned for portals that have another portal or a block behind them and use baritone to avoid them.
   - **Portal Avoid Distance** - This is the distance in blocks before the portal trap where bounce will be paused and baritone will go around the portal.
   - **Portal Scan Width** - This is the width in the direction of the highway, centered at the start position, which will be scanned for possible portal traps.

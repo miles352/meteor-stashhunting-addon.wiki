@@ -12,7 +12,7 @@ This module provides some additional uses of an elytra. While the module is enab
 - **Lock Yaw** - If this is enabled, your yaw will be automatically set. The yaw is determined by the closest 45 degree angle when activating the module.
 - **Use Custom Yaw** - This only needs to be enabled if you would like to use an angle that is not a multiple of 45, for example 32.
   - **Yaw** - The custom yaw you want to use. This needs to be set if you want the obstacle passer to work on a non 45 angle, even if you don't want to lock yaw.
- - **Y Motion Boost** - Uses a bypass for grim on 2b2t to allow you to bounce up to 105 bps.
+ - **Y Motion Boost** - Uses a bypass for grim on 2b2t to allow you to bounce up to 200 bps.
 
 **Highway Obstacle Passer** - Enables the highway obstacle passer and all the settings related to it.
 - **Use Custom Start Position** - The default start position is (0, 0, 0), so this only needs to be set if the highway you are on does not pass through the origin. For example: ringroads, diamonds, random tunnels, etc.

@@ -6,14 +6,12 @@ This module provides some additional uses of an elytra. While the module is enab
 **Toggle Elytra** - This will switch your chest piece to an elytra on activation and back to a chestplate on deactivation.
 **Bounce** - Enabling this setting will enable the other options related to elytra bounce.
 - **Lock Pitch** - This will set your pitch depending on what you enable next.
-    - **Auto Adjust Pitch** - If enabled, pitch will be set based on speed, otherwise it is directly set.
-    - **Pitch** - When Auto Adjust Pitch is disabled, pitch will be set to whatever number you put here.
-    - **Speed** - When Auto Adjust Pitch is enabled, pitch will be set automatically to try to get you to the speed you set here (in bps).
+    - **Pitch** - When Auto Adjust Pitch is disabled, pitch will be set to whatever number you put here. 
 - **Lock Yaw** - If this is enabled, your yaw will be automatically set. The yaw is determined by the closest 45 degree angle when activating the module.
 - **Use Custom Yaw** - This only needs to be enabled if you would like to use an angle that is not a multiple of 45, for example 32.
   - **Yaw** - The custom yaw you want to use. This needs to be set if you want the obstacle passer to work on a non 45 angle, even if you don't want to lock yaw.
  - **Y Motion Boost** - Uses a bypass for grim on 2b2t to allow you to bounce up to 200 bps.
-
+   - **Speed** - Caps your speed at this number, in BPS.
 **Highway Obstacle Passer** - Enables the highway obstacle passer and all the settings related to it.
 - **Use Custom Start Position** - The default start position is (0, 0, 0), so this only needs to be set if the highway you are on does not pass through the origin. For example: ringroads, diamonds, random tunnels, etc.
   - **Start Position** - The start position. Click "Set Here" on the highway/tunnel where you want the obstacle passer to path find to. The Y value is ignored.

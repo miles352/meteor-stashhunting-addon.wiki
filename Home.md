@@ -12,7 +12,7 @@ This module provides some additional uses of an elytra. While the module is enab
   - **Yaw** - The custom yaw you want to use. This needs to be set if you want the obstacle passer to work on a non 45 angle, even if you don't want to lock yaw.
  - **Y Motion Boost** - Uses a bypass for grim on 2b2t to allow you to bounce up to 200 bps.
    - **Speed** - Caps your speed at this number, in BPS.
-**Highway Obstacle Passer** - Enables the highway obstacle passer and all the settings related to it.
+- **Highway Obstacle Passer** - Enables the highway obstacle passer and all the settings related to it.
 - **Use Custom Start Position** - The default start position is (0, 0, 0), so this only needs to be set if the highway you are on does not pass through the origin. For example: ringroads, diamonds, random tunnels, etc.
   - **Start Position** - The start position. Click "Set Here" on the highway/tunnel where you want the obstacle passer to path find to. The Y value is ignored.
 - **Away From Start Position** - If enabled, you will go away from the start position, if disabled you will go towards it.
